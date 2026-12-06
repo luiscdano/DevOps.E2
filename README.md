@@ -1,4 +1,20 @@
-# DevOps.E2
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/luiscdano/CmLayer/main/assets/img/isotipo01.png" alt="⚙️ DevOps.E2" width="110" />
+
+# ⚙️ DevOps.E2
+
+**Recorrido práctico de DevOps: CI/CD, contenedores, automatización, monitoreo y despliegue**
+
+![ITLA](https://img.shields.io/badge/ITLA-Electiva_2_%C2%B7_DevOps-0A2540?style=for-the-badge) ![Semanas](https://img.shields.io/badge/Semanas-S1_a_S16-2EA44F?style=for-the-badge)
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+<sub>🧩 Un proyecto de <a href="https://github.com/luiscdano/CmLayer"><b>CmLayer</b></a> · <a href="https://github.com/luiscdano/GrupoDiCed">Grupo DiCed</a></sub>
+
+</div>
+
+---
 
 Este es mi repositorio público para la práctica de la asignatura **Electiva 2 (DevOps)** en el Instituto Tecnológico de las Américas (ITLA), bajo la conducción del docente **Elvys Cruz**.
 
@@ -6,7 +22,7 @@ Aquí documento de forma progresiva los conceptos, prácticas y evidencias que d
 
 ---
 
-## Objetivo General del Repositorio
+## 🎯 Objetivo General del Repositorio
 - Aplicar los principios fundamentales de DevOps en un entorno práctico.
 - Utilizar control de versiones con ramas (`main` y `dev`) como base del flujo de trabajo.
 - Implementar herramientas de planificación y seguimiento de tareas (Kanban).
@@ -14,13 +30,13 @@ Aquí documento de forma progresiva los conceptos, prácticas y evidencias que d
 
 ---
 
-## Estructura de Ramas
+## 🌿 Estructura de Ramas
 - **main**: Rama estable que representa los entregables validados y listos como versión final.
 - **dev**: Rama de desarrollo donde se realizan los cambios, mejoras y pruebas antes de ser promovidos a `main`.
 
 ---
 
-## Flujo de Trabajo
+## 🔄 Flujo de Trabajo
 1. Desarrollo de cambios en la rama `dev`  
 2. Creación de Pull Request (`dev → main`)  
 3. Revisión y validación de los cambios  
@@ -28,7 +44,7 @@ Aquí documento de forma progresiva los conceptos, prácticas y evidencias que d
 
 ---
 
-## S1 — Introducción a DevOps
+## 🧭 S1 — Introducción a DevOps
 
 ### Objetivo de la Semana
 Comprender los fundamentos de DevOps y establecer la base técnica del proyecto mediante la creación de un repositorio público con control de ramas y estructura profesional.
@@ -85,7 +101,7 @@ Esta semana comprendí que DevOps no es solo una herramienta o metodología, sin
 
 ---
 
-## S2 — Herramientas de Comunicación y Colaboración
+## 💬 S2 — Herramientas de Comunicación y Colaboración
 
 ### Objetivo de la Semana
 Implementar una herramienta visual de planificación y seguimiento de tareas mediante un tablero Kanban, reforzando la importancia de la comunicación, la trazabilidad y la organización del trabajo en entornos DevOps.
@@ -146,7 +162,7 @@ Usar el tablero Kanban me permitió comprender cómo la planificación visual me
 
 ---
 
-## S3 — Herramientas CI/CD y Automatización
+## ⚙️ S3 — Herramientas CI/CD y Automatización
 
 ### Objetivo de la Semana
 Crear una página web del proyecto y desplegarla automáticamente en la nube desde GitHub usando **GitHub Pages** como base del flujo CI/CD.
@@ -211,7 +227,7 @@ Esta semana me permitió conectar teoría y práctica de CI/CD en un caso real: 
 
 ---
 
-## S4 — Integración Continua (CI)
+## 🔁 S4 — Integración Continua (CI)
 
 ### Objetivo de la Semana
 Implementar una integración continua con GitHub Actions que, al subir cambios a la rama `main`, envíe una notificación a `ntfy.sh/devops-itla`.
@@ -244,7 +260,7 @@ Esta práctica fortaleció mi enfoque DevOps al incorporar retroalimentación in
 
 ---
 
-## S5 — 1er Parcial: Integración Continua con Surge.sh y GitHub Actions
+## 🔁 S5 — 1er Parcial: Integración Continua con Surge.sh y GitHub Actions
 
 ### Objetivo de la Semana
 Adapté el proyecto existente para desplegar automáticamente la web en **Surge.sh** al hacer `push` a `main`, manteniendo la trazabilidad en GitHub Actions y la sincronización con el tablero Kanban.
@@ -294,7 +310,7 @@ Nota: el token de Surge **no** debe guardarse en código ni en archivos versiona
 
 ---
 
-## S6 — Contenedores: Nginx con Docker Compose
+## 🐳 S6 — Contenedores: Nginx con Docker Compose
 
 ### Objetivo de la Semana
 Servir una pagina web usando `nginx` y `docker compose`, montando el contenido desde `src/`.
@@ -327,7 +343,7 @@ Servir una pagina web usando `nginx` y `docker compose`, montando el contenido d
 
 ---
 
-## S7 — Docker Compose: App Hola Mundo + MySQL
+## 🐳 S7 — Docker Compose: App Hola Mundo + MySQL
 
 ### Objetivo de la Semana
 Crear una aplicacion web "Hola mundo" conectada a una base de datos MySQL usando `docker compose`.
@@ -379,7 +395,7 @@ Crear una aplicacion web "Hola mundo" conectada a una base de datos MySQL usando
 
 ---
 
-## S8 — Automatizacion con Ansible en 5 servidores Ubuntu
+## 🤖 S8 — Automatizacion con Ansible en 5 servidores Ubuntu
 
 ### Objetivo de la Semana
 Usar Ansible para automatizar tareas de administracion en 5 servidores Ubuntu creados con Docker.
@@ -451,7 +467,7 @@ Usar Ansible para automatizar tareas de administracion en 5 servidores Ubuntu cr
 
 ---
 
-## S9 — Introduccion a Azure DevOps
+## 🧭 S9 — Introduccion a Azure DevOps
 
 ### Objetivo de la Semana
 Cumplir la practica operativa de Azure DevOps y dejar evidencia completa en repo, Kanban y foro.
@@ -540,7 +556,7 @@ La lectura base de S9 fue cerrada el **14 de marzo de 2026** (issue #15). El **2
 
 ---
 
-## S10 — 2do Parcial: Servidor Web con Ansible
+## 📝 S10 — 2do Parcial: Servidor Web con Ansible
 
 ### Objetivo de la Semana
 Automatizar la implementacion de un servidor web con Ansible, publicar el codigo en GitHub y registrar evidencia integral.
@@ -588,13 +604,13 @@ Automatizar la implementacion de un servidor web con Ansible, publicar el codigo
 
 ---
 
-## Ruta Consolidada (S12-S16)
+## 🗺️ Ruta Consolidada (S12-S16)
 
 Nota: las Semanas 12, 13, 14 y 15 quedaron completadas y la Semana 16 se cierra en este bloque final.
 
 ---
 
-## S12 — Monitoreo y Observabilidad
+## 📈 S12 — Monitoreo y Observabilidad
 
 ### Objetivo de la Semana
 Habilitar un sistema basico de monitoreo para aplicaciones y servicios usando `Prometheus`, `Grafana` y `node-exporter` con `Docker Compose`.
@@ -665,7 +681,7 @@ La guia base del docente usaba un `docker-compose.yml` minimo con configuracion 
 
 ---
 
-## S13 — Despliegue a Produccion
+## 🚀 S13 — Despliegue a Produccion
 
 ### Objetivo de la Semana
 Completar el ciclo solicitado: app web Hola Mundo, contenerizacion con Docker y publicacion en Docker Hub.
@@ -721,7 +737,7 @@ Completar el ciclo solicitado: app web Hola Mundo, contenerizacion con Docker y 
 
 ---
 
-## S14 — Cont. Despliegue a Produccion
+## 🚀 S14 — Cont. Despliegue a Produccion
 
 ### Objetivo de la Semana
 Automatizar el ciclo de entrega para que cada `push` a `main`:
@@ -812,7 +828,7 @@ Configurar en `Settings > Secrets and variables > Actions`:
 
 ---
 
-## S15 — Mejores Practicas en DevOps
+## 🏅 S15 — Mejores Practicas en DevOps
 
 ### Entregable completado
 Se elaboro un mapa mental a partir de la lectura de mejores practicas en DevOps, conectando los ejes solicitados para la semana:
@@ -843,7 +859,7 @@ Se elaboro un mapa mental a partir de la lectura de mejores practicas en DevOps,
 
 ---
 
-## S16 — Proyecto Final de DevOps
+## 🏁 S16 — Proyecto Final de DevOps
 
 ### Objetivo Final
 Cerrar el cuatrimestre con una practica integral CI/CD que cumpla el flujo solicitado:
@@ -907,6 +923,16 @@ Configurar en `Settings > Secrets and variables > Actions`:
 
 ---
 
-## Autor
+## 👤 Autor
 **Luis Emilio Cedano, Matr.2024-0128**  
 ITLA – Electiva 2 (DevOps)
+
+---
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/luiscdano/CmLayer/main/assets/img/isotipo01.png" alt="CmLayer" width="70" />
+
+<sub>Desarrollado por <b><a href="https://github.com/luiscdano">Luis E. Cedano</a></b> · <a href="https://github.com/luiscdano/CmLayer">CmLayer</a>, división tecnológica de <a href="https://github.com/luiscdano/GrupoDiCed">Grupo DiCed</a></sub>
+
+</div>
